@@ -11,9 +11,10 @@
 本项目有两个command：
 
 `get_playingList.command`：读取网易云的`playingList`文件，该文件保存了网易云当前的播放列表，最后生成`./data/songs.json`文件。包含自动寻找和手动选择两种。
-`install_shortcut.command`：为当前mac添加一个快捷指令。运行该快捷指令后，如果没有打开网易云，那么先打开网易云，清空播放列表，然后打乱`songs.json`中的歌曲，并添加到网易云的播放列表，开始播放。如果希望改变随机的歌曲池，那么需要重新运行`get_playingList.command`获得。
 
-运行过程所产生的所有数据文件，均保存在当前目录下。
+`install_shortcut.command：为当前mac添加一个快捷指令。运行该快捷指令后，如果没有打开网易云，那么先打开网易云，清空播放列表，然后打乱`songs.json`中的歌曲，并添加到网易云的播放列表，开始播放。如果希望改变随机的歌曲池，那么需要重新运行`get_playingList.`获得歌曲列表。
+
+运行过程所产生的所有数据文件，均保存在./data/下。
 
 ## 详细流程
 
