@@ -1,0 +1,34 @@
+/data/
+/imports/
+.DS_Store
+*.shortcut
+playingList*
+songs.json
+last.json
+status.txt
+# macOS 系统文件
+.DS_Store
+._*
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 虚拟环境
+.venv/
+venv/
+
+# 编辑器配置
+.idea/
+.vscode/
+
+# 日志
+*.log
+
+# 个人环境变量
+.env
+
+# 网易云个人播放数据
+playingList
+songs.json
+songs.txt
